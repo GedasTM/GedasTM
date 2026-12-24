@@ -1,4 +1,4 @@
 - 👋 Hi, I’m GedasTM
 - 👀 I’m interested in app and game development
-- 🌱 I’m currently learning Flutter and Go
-- 📫 How to reach me - I have open DMs on twitter @GedasTM
+- 🌱 I like trees
+- 📫 How to reach me - just message me
